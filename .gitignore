@@ -1,0 +1,12 @@
+/data/
+/outputs/
+*.csv
+*.xlsx
+*.docx
+*.pdf
+*.pkl
+.env
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
